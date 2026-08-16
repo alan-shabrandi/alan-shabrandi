@@ -1,49 +1,42 @@
-# Hi 👋, I'm Alan Shabrandi
-
-### Senior Backend Engineer • Go Specialist
-
-Building reliable, scalable backend systems & modern web applications.
-
----
-
-### 🚀 About Me
-
-* 🔭 **Currently Working On:** Enterprise document platforms at Snap Drive & high-performance backend platforms.
-* 💬 **Ask Me About:** Go (Golang), System Design, Clean Architecture, Distributed Systems, PostgreSQL, and Modular Monoliths.
-* ⚡ **Fun Fact:** I spend 80% of my time designing systems so I only have to debug for 20%.
-* 📫 **How to Reach Me:** [alan.shabrandi@example.com](mailto:alan.shabrandi@example.com)
-* 🌐 **Portfolio:** [alan-shabrandi.com](https://alan-shabrandi.com)
-
----
-
-### 🛠️ Tech Stack & Architecture
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-
----
-
-### 📊 GitHub Stats
+<h1 align="center">Alan Shabrandi</h1>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=alan-shabrandi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=alan-shabrandi&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" />
+  <strong>Senior Backend Engineer • Go Specialist</strong><br>
+  <em>Building reliable, scalable backend systems & modern web applications.</em>
+</p>
+
+<p align="center">
+  <a href="https://alan-shabrandi.com">Portfolio</a> •
+  <a href="https://linkedin.com/in/alan-shabrandi">LinkedIn</a> •
+  <a href="mailto:alan.shabrandi@example.com">Email</a>
 </p>
 
 ---
 
-### 🌐 Connect with Me
+## About
+
+I am a backend engineer specializing in Go, system design, and distributed architectures. Currently, I focus on building enterprise document platforms at Snap Drive and designing high-performance backend systems. 
+
+My engineering philosophy is straightforward: I spend 80% of my time designing systems so I only have to debug for the remaining 20%. 
+
+**Current Focus:** Go (Golang), Clean Architecture, PostgreSQL, and Modular Monoliths.
+
+## Tech Stack
+
+**Backend & Core:**
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+
+**Data & Infrastructure:**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+## Metrics
 
 <p align="left">
-  <a href="https://linkedin.com/in/alan-shabrandi" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://github.com/alan-shabrandi" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="30" width="40" />
-  </a>
+  <img height="150" src="https://github-readme-stats-sigma-five.vercel.app/api?username=alan-shabrandi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Alan's GitHub Stats" />
+  <img height="150" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=alan-shabrandi&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" />
 </p>
