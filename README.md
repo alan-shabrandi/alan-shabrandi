@@ -39,21 +39,21 @@ AI-powered Git workflow automation tool:
 - Context-aware commit generation
 - Intelligent diff chunking and SHA-256 caching
 
-### Technical Expertise
 
-**Languages:** Go, Python, TypeScript, SQL
+<h3 align="center">⚡ Tech Stack & Tools</h3>
 
-**Backend:** Distributed Systems, Microservices, REST, gRPC
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=go,py,ts,postgres,mysql,redis,elasticsearch,rabbitmq,kafka,aws,kubernetes,docker,prometheus,grafana,githubactions&perline=8&theme=dark"
+    alt="Go, Python, TypeScript, PostgreSQL, MySQL, Redis, Elasticsearch, RabbitMQ, Kafka, AWS, Kubernetes, Docker, Prometheus, Grafana and GitHub Actions"
+  />
+</p>
 
-**Databases:** PostgreSQL, MySQL, Redis, Elasticsearch
-
-**Messaging:** RabbitMQ, Apache Kafka
-
-**Infrastructure:** AWS, Kubernetes, Docker, Helm
-
-**Observability:** Prometheus, Grafana, OpenTelemetry
-
-**Security:** OAuth2, JWT, HMAC, Multi-tenancy, PostgreSQL RLS
+<p align="center">
+  <sub>
+    Also working with: Helm · OpenTelemetry · gRPC · OpenAPI · OAuth2 · JWT · HMAC · PostgreSQL RLS
+  </sub>
+</p>
 
 ### Let's Connect
 
