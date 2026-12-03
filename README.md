@@ -1,42 +1,55 @@
-<h1 align="center">Alan Shabrandi</h1>
 
-<p align="center">
-  <strong>Senior Backend Engineer • Go Specialist</strong><br>
-  <em>Building reliable, scalable backend systems & modern web applications.</em>
-</p>
+# Alan Shabrandi
 
-<p align="center">
-  <a href="https://alan-shabrandi.com">Portfolio</a> •
-  <a href="https://linkedin.com/in/alan-shabrandi">LinkedIn</a> •
-  <a href="mailto:alan.shabrandi@example.com">Email</a>
-</p>
+### Senior Backend Engineer | Go & Python
 
----
+Building reliable, scalable distributed systems for fintech, identity, and high-traffic applications.
 
-## About
+I specialize in backend architecture, high-performance APIs, payment systems, and distributed systems engineering.
 
-I am a backend engineer specializing in Go, system design, and distributed architectures. Currently, I focus on building enterprise document platforms at Snap Drive and designing high-performance backend systems. 
+### Engineering Highlights
 
-My engineering philosophy is straightforward: I spend 80% of my time designing systems so I only have to debug for the remaining 20%. 
+- 6+ years of backend engineering experience
+- Built services supporting **2.3M+ monthly active users**
+- Designed systems handling **30K peak concurrent users**
+- Maintained **99.9% platform availability**
+- Experienced in distributed systems, incident management, and cloud-native infrastructure
 
-**Current Focus:** Go (Golang), Clean Architecture, PostgreSQL, and Modular Monoliths.
+### Featured Projects
 
-## Tech Stack
+**[JanusGate](https://github.com/alan-shabrandi/JanusGate)**
 
-**Backend & Core:**
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+High-performance Go API Gateway featuring:
+- 15K requests/sec with sub-2ms latency
+- Lock-free routing updates
+- JWT authentication and distributed rate limiting
+- OpenTelemetry observability
 
-**Data & Infrastructure:**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+**[Scribe](https://github.com/alan-shabrandi/scribe)**
 
-## Metrics
+AI-powered Git workflow automation tool:
+- Go CLI and VS Code extension
+- Context-aware commit generation
+- Intelligent diff chunking and SHA-256 caching
 
-<p align="left">
-  <img height="150" src="https://github-readme-stats-extended.vercel.app/api?username=alan-shabrandi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Alan's GitHub Stats" />
-  <img height="150" src="https://github-readme-stats-extended.vercel.app/api/top-langs/?username=alan-shabrandi&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" />
-</p>
+### Technical Expertise
+
+**Languages:** Go, Python, TypeScript, SQL
+
+**Backend:** Distributed Systems, Microservices, REST, gRPC
+
+**Databases:** PostgreSQL, MySQL, Redis, Elasticsearch
+
+**Messaging:** RabbitMQ, Apache Kafka
+
+**Infrastructure:** AWS, Kubernetes, Docker, Helm
+
+**Observability:** Prometheus, Grafana, OpenTelemetry
+
+**Security:** OAuth2, JWT, HMAC, Multi-tenancy, PostgreSQL RLS
+
+### Let's Connect
+
+- [LinkedIn](https://linkedin.com/in/alan-shabrandi)
+- [GitHub](https://github.com/alan-shabrandi)
+- Email: alan.shabrandi@gmail.com
