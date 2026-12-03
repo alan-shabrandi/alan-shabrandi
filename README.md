@@ -30,7 +30,7 @@
 
 ---
 
-## 📈 Impact at a Glance
+## Impact at a Glance
 
 <table align="center">
   <tr>
@@ -48,7 +48,7 @@
 
 ---
 
-## 🏗️ Featured Projects
+## Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -57,7 +57,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | | |
 |---|---|
@@ -70,18 +70,18 @@
 
 ---
 
-## 🌍 Location & Mobility
+## Location & Mobility
 
-- 📍 **Based in:** Tehran, Iran
-- 🎯 **Target market:** Europe
-- ✈️ **Preferred destinations:** Netherlands · Germany · Spain
-- 🛂 **Work authorization:** Visa sponsorship / work permit support required
+- **Based in:** Tehran, Iran
+- **Target market:** Europe
+- **Preferred destinations:** Netherlands · Germany · Spain
+- **Work authorization:** Visa sponsorship / work permit support required
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I'm open to Senior Backend roles in Europe, especially around payments, identity, and distributed systems.
 
-- 💼 [LinkedIn](https://linkedin.com/in/alan-shabrandi)
-- 📧 [alan.shabrandi@gmail.com](mailto:alan.shabrandi@gmail.com)
+- [LinkedIn](https://linkedin.com/in/alan-shabrandi)
+- [alan.shabrandi@gmail.com](mailto:alan.shabrandi@gmail.com)
