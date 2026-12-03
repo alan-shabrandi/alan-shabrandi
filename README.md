@@ -1,3 +1,10 @@
+<p align="center">
+  <img
+    src="./github-banner.png"
+    alt="Build. Scale. Innovate."
+    width="100%"
+  />
+</p>
 
 # Alan Shabrandi
 
