@@ -14,6 +14,14 @@ Building reliable, scalable distributed systems for fintech, identity, and high-
 
 I specialize in backend architecture, high-performance APIs, payment systems, and distributed systems engineering.
 
+### 🌍 Location & Mobility
+
+- **Current Location:** Tehran, Iran
+- **Target Market:** Europe
+- **Preferred Destinations:** Netherlands, Germany, Spain
+- **Relocation:** Open to relocation across Europe
+- **Work Authorization:** Visa sponsorship / work permit support required
+
 ### Engineering Highlights
 
 - 6+ years of backend engineering experience
