@@ -55,6 +55,23 @@ AI-powered Git workflow automation tool:
   </sub>
 </p>
 
+
+<h3 align="center">📊 GitHub Metrics</h3>
+
+<p align="center">
+  <img
+    src="./profile/stats.svg"
+    height="165"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="./profile/top-langs.svg"
+    height="165"
+    alt="Most Used Languages"
+  />
+</p>
+
+
 ### Let's Connect
 
 - [LinkedIn](https://linkedin.com/in/alan-shabrandi)
