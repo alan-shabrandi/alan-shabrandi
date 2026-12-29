@@ -45,13 +45,3 @@ A genetic algorithm for the single-vehicle Open Vehicle Routing Problem. It star
 | **Infrastructure** | Docker, Kubernetes, AWS, GitHub Actions, Prometheus, OpenTelemetry |
 
 ---
-
-<div align="center">
-
-Based in Iran · Open to relocating to Europe
-
-<!-- Add your links here, for example:
-[LinkedIn](https://www.linkedin.com/in/your-handle) · [Email](mailto:you@example.com)
--->
-
-</div>
